@@ -1,0 +1,6 @@
+# fecha | tema | formato (plataforma o animado)
+2026-12-05 | facturacion | animado
+2026-12-07 | hoteles | animado
+2026-12-10 | comandas | animado
+2026-12-11 | inventario | animado
+2026-12-12 | recargos-nomina | plataforma
