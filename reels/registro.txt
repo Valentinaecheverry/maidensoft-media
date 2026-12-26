@@ -5,3 +5,4 @@
 2026-12-11 | inventario | animado
 2026-12-12 | recargos-nomina | plataforma
 2026-12-14 | comisiones de vendedores | animado
+2026-12-26 | comisiones-cierre | animado
